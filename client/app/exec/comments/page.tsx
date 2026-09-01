@@ -384,7 +384,7 @@ export default function ExecCommentsPage() {
           title="ความคิดเห็นหน่วยงาน"
           right={
             <span className="rounded-full border border-sky-100 bg-sky-50 px-3 py-1 text-xs font-semibold text-sky-700">
-              แสดง {formatCount(filteredDepartments.length)} จากทั้งหมด {formatCount(departments.length)} หน่วยงาน
+              ทั้งหมด {formatCount(departments.length)} หน่วยงาน
             </span>
           }
         >

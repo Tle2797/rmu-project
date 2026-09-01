@@ -178,7 +178,7 @@ export default function LoginPage() {
                 <div>
                   <label className="mb-1.5 flex items-center gap-2 text-sm font-medium text-slate-700">
                     <User size={16} className="text-slate-400" />
-                    ชื่อผู้ใช้เข้างานระบบ
+                    ชื่อผู้เข้าใช้งานระบบ
                   </label>
                   <div className="relative">
                     <input
